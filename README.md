@@ -6,7 +6,7 @@ Independent developer with a soft spot for craft. I build tools for people who m
 
 ## On the loom
 
-**[Bead Atelier](https://seedbeadpattern.com/)** · [source](https://github.com/liu-dow/beads)<br>
+**[Bead Atelier](https://seedbeadpattern.com/)**<br>
 A free seed bead pattern maker. Draw a bracelet, earring or charm in the browser, check it in 3D, then export a PDF chart and bead list.
 
 **[Bead Colour Library](https://github.com/liu-dow/seedbead-color-library)**<br>
