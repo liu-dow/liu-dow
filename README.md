@@ -8,7 +8,7 @@ Independent developer with a soft spot for craft. I build tools for people who m
 
 <a href="https://seedbeadpattern.com/"><picture><source media="(max-width: 600px)" srcset="assets/atelier-narrow.svg"><img src="assets/atelier.svg" width="100%" alt="Bead Atelier. A free seed bead pattern maker. Draw a bracelet, earring or charm in the browser, check it in 3D, then export a PDF chart and bead list."></picture></a>
 
-<picture><source media="(max-width: 600px)" srcset="assets/library-narrow.svg"><img src="assets/library.svg" width="100%" alt="Bead Colour Library. 206 beading colours, sorted by finish before hue, because a matte blue and a metallic blue are not the same blue."></picture>
+<a href="https://github.com/liu-dow/seedbead-color-library"><picture><source media="(max-width: 600px)" srcset="assets/library-narrow.svg"><img src="assets/library.svg" width="100%" alt="Bead Colour Library. 206 beading colours, sorted by finish before hue, because a matte blue and a metallic blue are not the same blue."></picture></a>
 
 <a href="https://liu-dow.github.io/lidou/"><picture><source media="(max-width: 600px)" srcset="assets/lidou-narrow.svg"><img src="assets/lidou.svg" width="100%" alt="Lidou 立豆. A mobile app for making artwork, with AR preview. The link goes to its support and privacy pages."></picture></a>
 
